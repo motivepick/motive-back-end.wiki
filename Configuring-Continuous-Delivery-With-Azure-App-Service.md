@@ -1,0 +1,3 @@
+Based on [this article](https://learn.microsoft.com/en-us/azure/app-service/deploy-github-actions).
+
+1. Go to your Azure App Service, then to Deployment, then Deployment Center. Configure deployment from GitHub. If you do not see your organization in the list, make sure Azure App Service application has access to your organizations. To do that, go to https://github.com/settings/applications, click the "Azure App Service" application, and press "Grant" for the needed organizations under the "Organization access" list.
